@@ -3,7 +3,7 @@
 | **Scrummaster**   | Omar       |       | 
 | **Product Owner** | Cees Lust         |       |
 | **Naam** | **Wat heb ik gisteren gedaan?** |  **Wat ga ik vandaag doen?** | **Welke obstakels houden mij tegen?** | **Afspraken om obstakels weg te nemen** |
-| Dominik | Merge conflict fixen |  | | | 
+| Dominik | Projecten aanmaken |  | | | 
 | Omar   | Database tabellen maken | Scroll | | |
 
 | Datum:   | 14/5/2026   | Tijd:  | 9:00  |       |
@@ -11,7 +11,7 @@
 | **Scrummaster**   | Omar       |       | 
 | **Product Owner** | Cees Lust         |       |
 | **Naam** | **Wat heb ik gisteren gedaan?** |  **Wat ga ik vandaag doen?** | **Welke obstakels houden mij tegen?** | **Afspraken om obstakels weg te nemen** |
-| Dominik | Merge conflict fixen |  | | | 
+| Dominik |  |  | | | 
 | Omar   | Backend message api maken | Scroll | | |
 
 | Datum:   | 17/5/2026   | Tijd:  | 9:00  |       |
@@ -35,7 +35,7 @@
 | **Scrummaster**   | Omar       |       | 
 | **Product Owner** | Cees Lust         |       |
 | **Naam** | **Wat heb ik gisteren gedaan?** |  **Wat ga ik vandaag doen?** | **Welke obstakels houden mij tegen?** | **Afspraken om obstakels weg te nemen** |
-| Dominik | Merge conflict fixen |  | | | 
+| Dominik | AI  integratie |  | | | 
 | Omar   | Authenticatie frontend verbinden | Scroll | | |
 
 | Datum:   | 26/5/2026   | Tijd:  | 9:00  |       |
@@ -43,6 +43,6 @@
 | **Scrummaster**   | Omar       |       | 
 | **Product Owner** | Cees Lust         |       |
 | **Naam** | **Wat heb ik gisteren gedaan?** |  **Wat ga ik vandaag doen?** | **Welke obstakels houden mij tegen?** | **Afspraken om obstakels weg te nemen** |
-| Dominik |  |  | | | 
+| Dominik | Ai frontend intergratie & Front end XD |  | | | 
 | Omar   | Automatisch inloggen na registratie | Register en login button verbergen na login | | |
 
